@@ -1,5 +1,2 @@
 **Wiki**
- - [test](test.com)
-
-**Test Sub heading**
- - [another test link](test.com)
+ - [Getting Started](/ArchaicQuest/ArchaicQuest-II/wiki/Getting-started)
