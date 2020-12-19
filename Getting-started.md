@@ -1,5 +1,3 @@
-# Getting Started
-
 This guide will help you download and setup ArchaicQuestII to work locally for the first time.
 
 ArchaicQuest II consists of 3 projects shown in the table below. Each project needs to be downloaded.
